@@ -2,6 +2,12 @@
 
 An independent, self-initiated 30-second AI-powered concept advertisement for **Cetaphil Gentle Skin Cleanser**, showcasing clean, hydrated, and confident skin.
 
+cetaphil-ai-advertisement/
+├── README.md
+├── cetaphil-ad-poster.png
+├── cetaphil-storyboard-script.png
+└── cetaphil-prompts.json
+
 ![Cetaphil Ad Poster](cetaphil-ad-poster.png)
 
 ## Project Overview
