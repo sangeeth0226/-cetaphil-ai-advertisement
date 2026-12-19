@@ -6,15 +6,15 @@ An independent, self-initiated 30-second AI-powered concept advertisement for **
 
 ```text
 cetaphil-ai-advertisement/
-├── README.md                          # Project overview, video link & workflow
+├── README.md
 ├── assets/
-│   ├── cetaphil-ad-poster.png         # Final vertical poster / thumbnail
-│   └── cetaphil-storyboard-script.png # 8-shot scene-by-scene storyboard table
+│   ├── cetaphil-ad-poster.png
+│   └── cetaphil-storyboard-script.png
 ├── prompts/
-│   └── cetaphil-prompts.json          # Structured JSON prompts (camera, visuals, voiceover)
+│   └── cetaphil-prompts.json
 └── video/
-    └── cetaphil-final-30s.mp4         # Final 30s HD video (or linked via Releases)
-
+    └── cetaphil-final-30s.mp4
+```
 ![Cetaphil Ad Poster](cetaphil-ad-poster.png)
 
 ## Project Overview
